@@ -1,0 +1,9 @@
+
+.idea/
+*.iml
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+git add calculator.py "data types.py" list_pipeline.py "string formatting.py" string_pipeline.py .gitignore
